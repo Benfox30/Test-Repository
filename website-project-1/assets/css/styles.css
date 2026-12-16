@@ -1,5 +1,5 @@
 body {
-    background-color: #A3C1DA; /* Pastel blue background */
+    background-color: #378ed4; /* Pastel blue background */
     margin: 0;
     font-family: Arial, sans-serif;
 }
@@ -7,7 +7,7 @@ body {
 nav {
     display: flex;
     align-items: center;
-    background-color: #ffffff; /* White background for the navbar */
+    background-color: #3587ca; /* White background for the navbar */
     padding: 10px 20px;
 }
 
